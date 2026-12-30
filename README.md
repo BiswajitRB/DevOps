@@ -35,4 +35,9 @@ Showcase my skills to recruiters
 
 💡 “Consistency is the key to mastering DevOps.”
 # DevOps-
-This repository documents my daily DevOps learning and practice, including Linux, Git, Docker, CI/CD, and cloud concepts, to build strong hands-on skills and prepare for DevOps roles.
+This repository documents my daily DevOps learning and practice, including Linux, Git, Docker, CI/CD, and cloud concepts, to build strong hands-on skills and prepare for DevOps roles. 
+
+
+
+
+
